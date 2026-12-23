@@ -33,3 +33,8 @@ python -m unittest discover -s tests -v
 ```
 
 Raw instructor datasets, assignment prompts, third-party course materials, credentials, student IDs, and graded submission exports are not included. The portfolio editions identify corrections and validation limits in their respective READMEs.
+
+## Cloud computing
+
+- [3D nearest-neighbor Bash exercise](cloud-computing/)
+- [Distributed TSP Optimization](https://github.com/keerthansa2001/distributed-tsp-optimization) — historical multi-site cloud/HPC orchestration and tested local batch/merge/checkpoint demo.
